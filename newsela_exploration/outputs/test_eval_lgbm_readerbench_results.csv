@@ -1,0 +1,2 @@
+model,config,num_leaves,learning_rate,min_data_in_leaf,n_estimators,n,mae,rmse,r2,within_1
+lgbm_readerbench,nl63_lr0.05_mdl20,63,0.05,20,110,1840,0.2766,0.4427,0.9779,0.9652

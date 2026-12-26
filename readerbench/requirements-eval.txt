@@ -1,0 +1,21 @@
+# Scoring, grade prediction and ReaderBench environment (Python 3.13).
+# Versions are those installed in the original scoring environment.
+# Install ReaderBench's own requirements.txt as well.
+torch==2.10.0
+transformers==5.3.0
+sentence-transformers==5.5.1
+lens-metric==0.2.0
+bert-score==0.3.13
+evaluate==0.4.6
+sacrebleu==2.6.0
+sacremoses==0.1.1
+lightgbm==4.6.0
+scikit-learn==1.8.0
+pandas==3.0.3
+pyarrow==24.0.0
+numpy==2.4.3
+scipy==1.17.1
+textstat==0.7.13
+wordfreq==3.1.1
+nltk==3.9.3
+matplotlib==3.10.9

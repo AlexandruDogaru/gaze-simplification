@@ -1,0 +1,9 @@
+model,split,n,mae,rmse,r2,within_1
+linear_fkgl,train,7360,1.1203,1.5445,0.7304,0.5841
+linear_fkgl,test,1840,1.1213,1.533,0.7347,0.5842
+ridge_fkgl,train,7360,1.1196,1.5456,0.73,0.5857
+ridge_fkgl,test,1840,1.1196,1.5329,0.7348,0.5864
+linear_readability,train,7360,0.8418,1.2239,0.8307,0.7217
+linear_readability,test,1840,0.8528,1.2458,0.8248,0.7234
+ridge_readability,train,7360,0.8418,1.2239,0.8307,0.7217
+ridge_readability,test,1840,0.8528,1.2458,0.8248,0.7234

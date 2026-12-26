@@ -1,0 +1,2 @@
+model,n,mae,rmse,r2,within_1
+linear_readerbench,1840,0.8295,1.1142,0.8599,0.6891

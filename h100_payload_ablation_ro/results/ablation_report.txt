@@ -1,0 +1,53 @@
+[scoring] 9 arms x 200 common slugs, refs=v(4,)
+[wrote] results/ablation_table.csv (1800 rows)
+
+=== Ablation: mean per arm ===
+              dsari    fkgl  len_ratio  n_selected
+arm                                               
+fkgl         32.870   9.536      0.933        2.48
+length       32.860   9.542      0.923        2.48
+rr           32.817  10.200      0.979        2.44
+random       32.786   9.796      0.980        2.48
+freq         32.709   9.915      0.995        2.48
+fprt         32.621   9.937      0.964        2.48
+surprisal    32.566  10.126      1.009        2.48
+whole_draft  32.108  12.858      0.975       11.52
+draft        32.025  13.072      1.000        0.00
+
+=== Paired Wilcoxon on D-SARI (higher is better) ===
+-- every arm vs the DRAFT (does a second pass help at all?) --
+        fkgl - draft     : Δ= +0.845  wins=166/200  p=2.74e-21
+        fprt - draft     : Δ= +0.596  wins=169/200  p=4.96e-21
+        freq - draft     : Δ= +0.684  wins=170/200  p=6.92e-22
+      length - draft     : Δ= +0.835  wins=162/200  p=3.66e-20
+      random - draft     : Δ= +0.761  wins=159/200  p=3.14e-17
+          rr - draft     : Δ= +0.792  wins=171/200  p=3.53e-24
+   surprisal - draft     : Δ= +0.541  wins=166/200  p=1.14e-18
+  whole_draft - draft     : Δ= +0.084  wins=125/200  p=2.32e-03
+-- every arm vs RANDOM (does the SELECTOR matter?) --
+        fkgl - random    : Δ= +0.084  wins=104/200  p=2.48e-01
+        fprt - random    : Δ= -0.165  wins= 91/200  p=5.08e-01
+        freq - random    : Δ= -0.077  wins= 95/200  p=8.97e-01
+      length - random    : Δ= +0.074  wins= 99/200  p=4.81e-01
+          rr - random    : Δ= +0.030  wins= 94/200  p=6.45e-01
+   surprisal - random    : Δ= -0.220  wins= 93/200  p=4.94e-01
+  whole_draft - random    : Δ= -0.678  wins= 45/200  p=1.04e-15
+
+=== Paired Wilcoxon on FKGL (lower is better) ===
+-- every arm vs the DRAFT (does a second pass help at all?) --
+        fkgl - draft     : Δ= -3.536  wins=  1/200  p=1.46e-34
+        fprt - draft     : Δ= -3.135  wins=  4/200  p=1.91e-34
+        freq - draft     : Δ= -3.157  wins=  3/200  p=3.45e-34
+      length - draft     : Δ= -3.530  wins=  0/200  p=3.06e-34
+      random - draft     : Δ= -3.276  wins=  0/200  p=1.44e-34
+          rr - draft     : Δ= -2.872  wins=  1/200  p=6.70e-34
+   surprisal - draft     : Δ= -2.946  wins=  3/200  p=3.45e-34
+  whole_draft - draft     : Δ= -0.214  wins= 87/200  p=1.17e-01
+-- every arm vs RANDOM (does the SELECTOR matter?) --
+        fkgl - random    : Δ= -0.260  wins= 79/200  p=5.87e-03
+        fprt - random    : Δ= +0.141  wins= 90/200  p=3.98e-01
+        freq - random    : Δ= +0.119  wins= 96/200  p=5.35e-01
+      length - random    : Δ= -0.254  wins= 78/200  p=6.42e-03
+          rr - random    : Δ= +0.404  wins=109/200  p=2.13e-03
+   surprisal - random    : Δ= +0.329  wins=107/200  p=5.65e-03
+  whole_draft - random    : Δ= +3.061  wins=198/200  p=3.09e-34

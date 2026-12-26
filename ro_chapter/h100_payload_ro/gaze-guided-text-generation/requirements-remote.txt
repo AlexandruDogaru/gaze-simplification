@@ -1,0 +1,14 @@
+# Minimal deps for running generate_simplification.py on a remote GPU.
+# Excludes the analysis-notebook stack (spaCy transformer pipeline, rpy2, R,
+# jupyter, matplotlib, seaborn, statsmodels — only needed locally to
+# reproduce paper figures).
+torch==2.6.0
+transformers==4.48.3
+accelerate==1.3.0
+numpy==2.2.4
+pandas==2.2.3
+scikit-learn==1.6.1
+wordfreq==3.1.1
+textstat==0.7.10
+tqdm==4.67.1
+bert-score==0.3.13   # arm F fidelity guard (window rewrite vs draft)

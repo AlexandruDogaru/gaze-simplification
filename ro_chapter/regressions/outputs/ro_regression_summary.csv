@@ -1,0 +1,4 @@
+model,mae,rmse,r2,within_1
+linear (readability: FKGL+LEMI+surface),0.815,1.194,0.8388,0.7393
+"ridge (ReaderBench-RO, full)",0.5608,0.7521,0.9361,0.8446
+"lightgbm (ReaderBench-RO, full)",0.3607,0.6083,0.9582,0.931

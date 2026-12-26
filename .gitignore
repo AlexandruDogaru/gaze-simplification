@@ -1,0 +1,50 @@
+# Licensed corpus and anything that embeds it (never commit)
+newsela_article_corpus_*/
+newsela_exploration/splits_with_5v/
+translate_test/ro_all/
+translate_test/manifest.json
+newsela_sources
+ro_sources/
+refs/
+drafts/
+h100_payload_v3/results/*.jsonl
+ro_chapter/h100_payload_ro/results/*.jsonl
+ro_chapter/nemotron_ro/outputs/*.jsonl
+ro_chapter/eval_ro/outputs/*.jsonl
+h100_payload_ablation*/results*/*.jsonl
+simplification_eval_nemotron/outputs/
+**/stories/
+texts.json
+
+# Eye-tracking data
+gaze-guided-generation-own/
+gaze-multihead/emtec/
+gaze-multihead/data/
+ro_words.parquet
+*per_trial*
+votes_rows.csv
+participants_rows.csv
+
+# Weights and third-party checkouts
+*.pt
+*.bin
+*.safetensors
+BERT_wiki*
+readerbench/ReaderBench/
+readerbench/outputs/
+resources/
+
+# Secrets, environments, noise
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+*.log
+*.tar.gz
+.DS_Store

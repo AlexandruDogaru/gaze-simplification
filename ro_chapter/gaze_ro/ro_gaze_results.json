@@ -1,0 +1,24 @@
+{
+  "backbone": "readerbench/RoGPT2-base",
+  "n_words": 1166,
+  "n_texts": 12,
+  "fprt": {
+    "en_mirror_r2": 0.1969,
+    "en_mirror_dev_texts": [
+      "Arg_PISACowsMilk",
+      "Lit_MagicMountain"
+    ],
+    "leave_text_out_r2_mean": 0.2211,
+    "leave_text_out_r2_std": 0.0839
+  },
+  "rr_rate": {
+    "en_mirror_r2": 0.1162,
+    "en_mirror_dev_texts": [
+      "Arg_PISACowsMilk",
+      "Lit_MagicMountain"
+    ],
+    "en_mirror_auc": 0.6508,
+    "leave_text_out_r2_mean": 0.1618,
+    "leave_text_out_r2_std": 0.1452
+  }
+}
