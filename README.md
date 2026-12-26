@@ -145,7 +145,7 @@ cite this work**, under [CC BY-NC 4.0](LICENSE). Cite the repository:
 ```bibtex
 @misc{gaze_simplification_2026,
   title        = {Gaze-guided text simplification (English and Romanian)},
-  author       = {AlexandruDogaru},
+  author       = {Dogaru, Alexandru},
   year         = {2026},
   howpublished = {\url{https://github.com/AlexandruDogaru/gaze-simplification}}
 }
@@ -153,6 +153,10 @@ cite this work**, under [CC BY-NC 4.0](LICENSE). Cite the repository:
 
 Code taken from the project credited below stays under its MIT license. The license does not
 cover the Newsela, EMTeC or MultiplEYE data, which have their own terms.
+
+## Contact
+
+Alexandru Dogaru, <alexandru.dogaru0222@gmail.com>
 
 ## Credits
 
