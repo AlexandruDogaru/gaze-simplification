@@ -1,5 +1,9 @@
 # Gaze-guided text simplification (English and Romanian)
 
+This is the code for my dissertation, *Aligning Language Models with Human Reading Behavior
+in Romanian*, for the Master's degree in Artificial Intelligence at the Faculty of Mathematics
+and Computer Science, University of Bucharest (UniBuc), 2026.
+
 Code and results for document simplification guided by predicted reading behaviour.
 A model drafts a simplification, a gaze model finds the sentences readers would most
 likely regress to (regression rate, RR), and the LM rewrites a window around them
@@ -147,6 +151,7 @@ cite this work**, under [CC BY-NC 4.0](LICENSE). Cite the repository:
   title        = {Gaze-guided text simplification (English and Romanian)},
   author       = {Dogaru, Alexandru},
   year         = {2026},
+  note         = {Code for the Master's dissertation ``Aligning Language Models with Human Reading Behavior in Romanian'', University of Bucharest},
   howpublished = {\url{https://github.com/AlexandruDogaru/gaze-simplification}}
 }
 ```
